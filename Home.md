@@ -6,5 +6,5 @@ make the script run better or look better.
 Thank you for using the script!
 
 This is my website I am currently setting up if you would like to check it out:
-[CORRUPT SAMURAI](corruptsamurai.com)
+[CORRUPT SAMURAI](https://corruptsamurai.com)
 (The website may be down at any given point)
